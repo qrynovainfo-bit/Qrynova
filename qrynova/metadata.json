@@ -1,0 +1,6 @@
+{
+  "name": "QRYNOVA",
+  "description": "Premium AI Social Feed, AI Media Generation Requests, Ad-Gate Monetization, Creator Wallet & Leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
